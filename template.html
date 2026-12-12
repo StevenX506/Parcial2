@@ -1,0 +1,66 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+        }
+
+        h2 {
+            background: #1f3a5f;
+            color: #fff;
+            padding: 5px;
+            margin: 18px 0 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border-bottom: 1px solid #ccc;
+            padding: 4px;
+            text-align: left;
+        }
+
+        .num {
+            text-align: right;
+        }
+
+        .alta {
+            color: #0a7a2f;
+            font-weight: bold;
+        }
+
+        .baja {
+            color: #b00020;
+        }
+
+        .sub {
+            font-weight: bold;
+            background: #eee;
+        }
+    </style>
+</head>
+<body>
+    <p>Periodo: <b>{{from}}</b> a <b>{{to}}</b></p>
+    {{#each categories}}
+    <h2>{{name}}</h2>
+    <table>
+        <tr><th>Producto</th><th class="num">Cantidad</th><th class="num">Monto total</th><th class="num">Precio prom./unidad</th><th>Clasificación</th></tr>
+        {{#each products}}
+        <tr>
+            <td>{{name}}</td>
+            <td class="num">{{qty}}</td>
+            <td class="num">{{amount}}</td>
+            <td class="num">{{avgPrice}}</td>
+            <td class="{{cssClass}}">{{label}}</td>
+        </tr>
+        {{/each}}
+        <tr class="sub"><td>Subtotal {{name}}</td><td class="num">{{totalQty}}</td><td class="num">{{totalAmount}}</td><td></td><td></td></tr>
+    </table>
+    {{/each}}
+</body>
+</html>

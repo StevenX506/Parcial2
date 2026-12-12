@@ -361,3 +361,5 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/reporte_2012.pdf
+/reporte_2013_h2.pdf

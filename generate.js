@@ -1,15 +1,20 @@
+require('dotenv').config();
 const fs = require('fs');
 const sql = require('mssql');
 const jsreport = require('@jsreport/jsreport-core')();
 jsreport.use(require('@jsreport/jsreport-handlebars')());
 jsreport.use(require('@jsreport/jsreport-chrome-pdf')());
 
+
 const dbConfig = {
-    server: 'localhost',        
-    database: 'AdventureWorks2019',
-    user: 'parcial2',
-    password: 'admin2026',
-    options: { trustServerCertificate: true }
+    server: process.env.DB_SERVER,
+    database: process.env.DB_DATABASE,
+    user: process.env.DB_USER,
+    password: process.env.DB_PASSWORD,
+    port: Number(process.env.DB_PORT),
+    options: {
+        trustServerCertificate: true
+    }
 };
 
 const QUERY = `

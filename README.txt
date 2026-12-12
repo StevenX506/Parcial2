@@ -23,6 +23,10 @@ npx puppeteer browsers install chrome-headless-shell
 - `@jsreport/jsreport-chrome-pdf`: generación de PDF.
 - `dotenv`: lectura de variables de entorno.
 
+npm i @jsreport/jsreport-core @jsreport/jsreport-handlebars @jsreport/jsreport-chrome-pdf mssql dotenv
+
+
+
 
 *Ejecución
 

@@ -26,6 +26,9 @@ npx puppeteer browsers install chrome-headless-shell
 npm i @jsreport/jsreport-core @jsreport/jsreport-handlebars @jsreport/jsreport-chrome-pdf mssql dotenv
 
 
+*Conexión
+
+Cambiar nombre a .env.example y agregar credenciales según corresponda.
 
 
 *Ejecución
